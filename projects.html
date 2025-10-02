@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Francis Ali</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h2>Francis Ali</h2>
+                <p>Python Developer</p>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="index.html#about">About</a>
+                <a href="#projects">Projects</a>
+                <button class="theme-toggle" id="themeToggle">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="projects-page">
+            <div class="container">
+                <div class="page-header">
+                    <h1>All Projects</h1>
+                    <p>A comprehensive showcase of my work across various domains</p>
+                </div>
+
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="web-backend">Web Backend</button>
+                    <button class="filter-btn" data-filter="mobile-desktop">Mobile & Desktop</button>
+                    <button class="filter-btn" data-filter="scraping">Web Scraping</button>
+                    <button class="filter-btn" data-filter="automation">Automation</button>
+                </div>
+
+                <div class="projects-grid-full">
+                    
+                    <div class="project-card-full" data-category="web-backend">
+                        <div class="project-image">
+                            <img src="https://i.postimg.cc/GhwbRvvs/Gemini-Generated-Image-4uzxym4uzxym4uzx.png" alt="" />
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Payme - A payment reception microservice</h3>
+                                <div class="project-links">
+                                    <!-- <a href="#" class="project-link">Documentation</a> -->
+                                    <a href="https://github.com/francisA88/payme" class="project-link">GitHub</a>
+                                    <a href="https://payme-46di.onrender.com" class="project-link">Live Demo</a>
+                                </div>
+                            </div>
+                            <p>A finance microservice for receiving payments via bank transfer only, using the Flutterwave API. It is intended to simplify the payment process for users when integrated into a larger application.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Flask</span>
+                                <span class="tech-tag">Microservices</span>
+                                <span class="tech-tag">API integration</span>
+                                
+                                <span class="tech-tag">SQL</span>
+                               
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-full" data-category="web-backend">
+                        <div class="project-image">
+                            <img src="https://i.postimg.cc/RZQM0qvV/image.png" alt="Beryl" />
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Beryl</h3>
+                                <div class="project-links">
+                                    <a href="https://beryl-efab.onrender.com" class="project-link">Live Demo</a>
+                                    <!-- <a href="#" class="project-link">GitHub</a> -->
+                                </div>
+                            </div>
+                            <p>A beautiful web application that uses web scraping and optical character recognition to search for solutions to examination questions that might already exist on the internet, thus helping students study and prepare more effectively</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Django</span>
+                                <span class="tech-tag">SQL</span>
+                                <span class="tech-tag">BeautifulSoup</span>
+                                <span class="tech-tag">OCR API</span>
+                                <span class="tech-tag">Requests</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card-full" data-category="scraping">
+                        <div class="project-image">
+                            <img src="https://i.postimg.cc/bwXBBTcs/image.png" alt="Job scraper dashboard" />
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Remote Job Scraper Dashboard</h3>
+                                <div class="project-links">
+                                    <!-- <a href="#" class="project-link">Documentation</a> -->
+                                    <a href="https://github.com/francisA88/Job-Scraper-Dashboard" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <p>Feature-rich desktop dashboard app that collects job postings from a specific platform, without having to open a browser. Email notifications are sent upon detection of new job postings.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">BeautifulSoup</span>
+                                <span class="tech-tag">SQLite</span>
+                                <span class="tech-tag">Kivy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-full" data-category="automation">
+                        <div class="project-image">
+                            <img src="https://i.postimg.cc/BZB9CKPT/image.png" alt="CSV to Google Sheet" />
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Data Migration Automation</h3>
+                                <div class="project-links">
+                                    <!-- <a href="#" class="project-link">Documentation</a> -->
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <p>A command line tool made with Python which enables seamless data migration from CSV files, whether local or remote, to Google Sheets.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Pandas</span>
+                                <span class="tech-tag">Gspread</span>
+                                <span class="tech-tag">Google API</span>
+                                <span class="tech-tag">Google OAuth httplib</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card-full" data-category="scraping">
+                        <div class="project-image">
+                            <img src="https://i.postimg.cc/W3TGM3y4/emails-scraper.png" alt="" />
+                        </div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Company Email Scraper</h3>
+                                <div class="project-links">
+                                    <a href="#" class="project-link">GitHub</a>
+                                </div>
+                            </div>
+                            <p>A script written for a client to scrape email addresses from a multitude of companies' websites to a csv file.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">Pandas</span>
+                                <span class="tech-tag">BeautifulSoup</span>
+                                <span class="tech-tag">Requests</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Let's Build Something Amazing</h3>
+                    <p>I'm always interested in new opportunities and exciting projects.</p>
+                </div>
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <strong>Email</strong>
+                        <a href="mailto:francisali692@gmail.com">francisali692@gmail.com</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>LinkedIn</strong>
+                        <a href="https://linkedin.com/in/francis-ali-b95880190" target="_blank">linkedin.com/in/francis-ali-b95880190</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>GitHub</strong>
+                        <a href="https://github.com/francisA88" target="_blank">github.com/francisA88</a>
+                    </div>
+                    <div class="contact-item">
+                        <strong>GitLab</strong>
+                        <a href="https://gitlab.com/francisali692" target="_blank">gitlab.com/francisali692</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Francis Ali. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
